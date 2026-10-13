@@ -2,7 +2,7 @@
 
 Full Stack Developer based in Pakistan. I build web apps with TypeScript, Node.js, Next.js, and PostgreSQL.
 
-Currently working at **VirtueNetz** where I've shipped 10+ production apps in 2 years — from AI-powered recruitment platforms to real-time logistics systems.
+Over the last 2 years I've shipped 10+ production apps — from AI-powered recruitment platforms to real-time logistics systems.
 
 ## Tech I use daily
 
