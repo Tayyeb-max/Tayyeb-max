@@ -1,51 +1,44 @@
-# Hey, I'm Tayyeb 👋
+# Hi, I'm Tayyeb
 
-Full Stack Developer based in Pakistan. I build web apps with TypeScript, Node.js, Next.js, and PostgreSQL.
+Full-stack developer from Rahim Yar Khan, Pakistan, with nearly 3 years of production work in TypeScript, Next.js, Node.js and PostgreSQL. I build web and mobile apps that teams rely on.
 
-Over the last 2 years I've shipped 10+ production apps — from AI-powered recruitment platforms to real-time logistics systems.
+**Open to full-time remote roles.** I can overlap with US, UK or Gulf hours.
 
-## Tech I use daily
+[![Portfolio](https://img.shields.io/badge/Portfolio-tayyabaslam.dev-111111?style=flat)](https://tayyabaslam.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tayyeb--aslam-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tayyeb-aslam/)
+[![Email](https://img.shields.io/badge/Email-tayyebaslam126%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tayyebaslam126@gmail.com)
+[![CV](https://img.shields.io/badge/CV-PDF-555555?style=flat&logo=readthedocs&logoColor=white)](https://tayyabaslam.dev/Tayyeb-Aslam-CV.pdf)
 
-**Backend:** Node.js, NestJS, Express, Laravel, GraphQL, REST APIs
-**Frontend:** Next.js, React, Tailwind CSS, Shadcn/UI
-**Databases:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle, Knex
-**Cloud & DevOps:** Docker, AWS (S3, EC2), Vercel, GitHub Actions
-**Other:** Stripe, PayPal, Socket.IO, Firebase, OpenAI API, Claude API
+## Stack
 
-## Projects I've worked on
+[![Stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,express,graphql,laravel,php,postgres,mysql,mongodb,redis,prisma,supabase,tailwind,docker,githubactions,vercel,azure,py,git&perline=12)](https://tayyabaslam.dev/#stack)
 
-### Thrive — EdTech SaaS for schools
-Built backend and admin panel from scratch. 500+ active users. 6 user roles, 52 fine-grained permissions, gamification (XP, levels, badges, leaderboards), real-time notifications via Socket.IO.
-**Stack:** Express, Next.js, PostgreSQL, Redis, Socket.IO, TypeScript
+![React Native](https://img.shields.io/badge/React_Native_(Expo)-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
 
-### HR Recruitment Platform — AI-powered hiring
-Full-stack ATS with AI candidate screening. Integrated OpenAI Realtime API for live voice interviews and Claude API for auto-screening CVs — cut manual review time by ~70%.
-**Stack:** Next.js, Prisma, PostgreSQL, OpenAI API, Claude API
+## Featured work
 
-### FusionGo — Shipment tracking platform
-Real-time logistics platform with live GPS tracking, OTP-verified deliveries, and push notifications. Multi-role: super admins, admins, customers, drivers.
-**Stack:** Node.js, PostgreSQL, Socket.IO, Firebase Cloud Messaging
+Client projects are from my work at VirtueNetz (since May 2024). Public demos use fictional data.
 
-### SpeakerMe — Speaker booking platform
-Full-stack: backend with Stripe billing and Redis caching across 103 endpoints, plus the Next.js admin panel. Users can find speakers, book events, manage subscriptions.
-**Stack:** Node.js, Next.js, PostgreSQL, Redis, Stripe
+| Project | What it is | Stack | Link |
+| --- | --- | --- | --- |
+| **DentaFlow** | Lab-management platform for orthodontic labs. White-label version of the production system I built: 24 active doctors, 260+ patient cases, 500+ treatment plans. | Next.js, Node.js, PostgreSQL, WebSockets | [Live demo](https://dentaflow.tayyabaslam.dev) · [Lab admin](https://dentaflow-admin.tayyabaslam.dev) |
+| **HR Recruitment Platform** | Multi-tenant applicant tracking system: 58 pages, 131 API routes, Playwright end-to-end tests, Gemini API output validated as JSON before use. | Next.js 14, Prisma, PostgreSQL, Redis | [Live demo](https://hr.tayyabaslam.dev) |
+| **Quick Switch 24/7** | B2B marketplace between SIM port-number vendors and resellers: 1,600+ carrier numbers managed across three portals and a separate NestJS API. | Next.js, NestJS, TypeScript, PostgreSQL | [quickswitch247.com](https://quickswitch247.com) (invite only) |
+| **Chitzy** | My end-to-end encrypted chat app: read receipts, groups, voice and video calls, on web, Android and Windows. | Next.js, TypeScript, Supabase | [Live](https://chitzy.tayyabaslam.dev) |
+| **IQ Task Manager** | Full-stack task app with a REST API, covered by 39 tests that run in CI. | Next.js, Prisma, PostgreSQL | [Live demo](https://tasks.tayyabaslam.dev) · [Source](https://github.com/Tayyeb-max/iq-task-manager) |
+| **SleekDock** | A dock, menu bar and island for Windows 10 and 11. Desktop side project. | C# | [Website](https://sleekdock.tayyabaslam.dev) · [Repo](https://github.com/Tayyeb-max/SleekDock) |
 
-### FindAnyAgent — Real estate platform
-Property search and agent discovery SaaS with file uploads, calendar management, Stripe billing. Built backend and 370+ component admin dashboard.
-**Stack:** Express.js, Drizzle ORM, AWS S3, Next.js, Stripe
+## Also built
 
-### Clinic Finance — Clinic management
-Full-stack clinic operations and finance tracking app — patient records, billing, reports.
-**Stack:** Node.js, Next.js, PostgreSQL, Cloudinary
+- **Clinic Finance Manager**: Next.js web app, Express API and an offline React Native (Expo) Android app in English and Urdu, with automated Google Play releases.
+- **Restaurant Social**: turns a restaurant's menu into a week of social posts, in Arabic (RTL) and English.
+- **Thrive**: Express API and Next.js admin for a school sustainability game, with live roles over Socket.IO and a 248-test Jest suite.
+- **TrustBrig**: redesigned an escrow platform's operator console with a white-label brand.
+- **ZATCA e-invoicing gateway**: signed UBL 2.1 XML and QR codes for Saudi Phase 2 e-invoices, cleared without errors in ZATCA's sandbox.
+- **Teams call-data pipeline**: Python on Azure Functions loading Microsoft Teams call records every night, with Bicep and CI.
+- **Accounting & HR suite**: upgraded a large Laravel app to Laravel 13 and PHP 8.4 and containerised it with Docker.
 
-## What I'm up to
-
-- Building AI-integrated backends (LLM tooling, RAG, agentic workflows)
-- Getting better at system design and cloud architecture
-- Open to remote full-stack roles — full-time or contract
-
-## Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tayyeb-aslam-529921309)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tayyebaslam65@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Tayyeb-max)
+More details and screenshots: **[tayyabaslam.dev](https://tayyabaslam.dev)**
