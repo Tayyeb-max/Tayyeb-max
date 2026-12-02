@@ -1,6 +1,6 @@
 # Hi, I'm Tayyeb
 
-Full-stack developer from Rahim Yar Khan, Pakistan, with nearly 3 years of production work in TypeScript, Next.js, Node.js and PostgreSQL. I build web and mobile apps that teams rely on.
+Full-stack developer from Rahim Yar Khan, Pakistan, with 3 years of production work in TypeScript, Next.js, Node.js and PostgreSQL. I build web and mobile apps that teams rely on.
 
 **Open to full-time remote roles.** I can overlap with US, UK or Gulf hours.
 
